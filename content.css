@@ -1,0 +1,41 @@
+.ac-error {
+  border-bottom: 2px wavy #ff4444 !important;
+  cursor: pointer;
+  background: rgba(255, 68, 68, 0.1);
+  transition: background 0.2s;
+}
+
+.ac-error:hover {
+  background: rgba(255, 68, 68, 0.2);
+}
+
+.ac-tooltip {
+  position: absolute;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  z-index: 999999;
+  display: none;
+  min-width: 200px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  animation: ac-fade-in 0.2s ease;
+}
+
+@keyframes ac-fade-in {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.ac-tooltip button:hover {
+  filter: brightness(1.1);
+}
+
+.ac-tooltip button:active {
+  transform: scale(0.98);
+}
+
+#ac-status {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
